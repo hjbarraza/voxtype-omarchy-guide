@@ -9,18 +9,20 @@ Whisper-quality transcription. No cloud. No subscription. No telemetry.
 
 <br/>
 
+**The fix for voxtype on modern kernels and Arch Linux.**<br/>
+<sub>If your built-in microphone went silent after a kernel update — this is the guide.</sub>
+
 </div>
 
 ---
 
-## In essence
+## Why this exists
 
-You hold **Right&nbsp;Control**. You speak. You release.<br/>
-Your words land at the cursor as if you had typed them.
+On a class of modern Alder&nbsp;Lake and Raptor&nbsp;Lake laptops — Razer&nbsp;Blade, several Lenovo and ASUS models, and others where the BIOS ships a zero-byte NHLT ACPI table — recent Linux kernels load the wrong SOF audio topology and the built-in microphone goes silent. Voxtype runs, the daemon listens, the hotkey fires — and Whisper transcribes only `"you"` from silence.
 
-Everything runs locally. The model lives on your disk. Your microphone never leaves the room. There is no account, no quota, no terms of service. The sentence ends when you let go.
+This guide is the end-to-end fix. It walks you from a fresh [Omarchy](https://omarchy.org) (or any modern Arch + Hyprland) install to working push-to-talk dictation in under fifteen minutes, including [the kernel module workaround](#the-dmic-fix) that brings the internal DMIC back to life on affected hardware.
 
-This guide walks you from a fresh [Omarchy](https://omarchy.org) install to working dictation in under fifteen minutes — and explains the one thing that goes wrong on certain Alder&nbsp;Lake laptops, with the exact fix.
+You hold **Right&nbsp;Control**. You speak. You release. Your words land at the cursor as if you had typed them. Everything runs locally. The model lives on your disk. Your microphone never leaves the room. There is no account, no quota, no terms of service. The sentence ends when you let go.
 
 <br/>
 
